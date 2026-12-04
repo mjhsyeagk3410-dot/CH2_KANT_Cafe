@@ -1,0 +1,33 @@
+<!-- 문제 3. 주문 폼 제출하기(HTML) -->
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="q3.js" defer></script>
+  </head>
+  <body>
+    <form id="order-form">
+      <input name="customer" required placeholder="이름" />
+      <select name="menu">
+        <option>아메리카노</option>
+        <option>카페라떼</option>
+        <option>녹차라떼</option>
+      </select>
+      <input name="qty" type="number" min="1" value="1" />
+      <button type="submit">주문</button>
+    </form>
+    <p id="order-msg"></p>
+    <ul id="order-list"></ul>
+  </body>
+</html>
+
+<!-- 
+예상 화면(두 번째 주문 후)
+
+이자바님, 아메리카노 1잔 주문 완료! (주문번호 2)
+#1 김칸트 - 카페라떼 x 2
+#2 이자바 - 아메리카노 x 1 
+-->

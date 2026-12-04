@@ -1,0 +1,40 @@
+<!-- 문제1 메뉴판 DOM 다루기 (HTML) -->
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="q1.js" defer></script>
+    <style>
+      .best {
+        color: crimson;
+        font-weight: 700;
+      }
+      .soldout {
+        color: gray;
+        text-decoration: line-through;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="cafe-title">오늘의 메뉴</h1>
+    "
+    <ul class="menu-list">
+      <li class="menu">아메리카노</li>
+      <li class="menu">카페라떼</li>
+      <li class="menu">바닐라라떼</li>
+      <li class="menu">녹차라떼</li>
+    </ul>
+    <p id="notice"></p>
+  </body>
+</html>
+
+<!-- 
+예상화면 
+
+제목: KANT 카페 
+메뉴판 목록: 아메리카노 / 카페라떼(빨간색 굵은 글씨)/ 녹차라떼(회색 취소선) / 아이스티 
+공지: NEW 아이스티 출시! 
+-->

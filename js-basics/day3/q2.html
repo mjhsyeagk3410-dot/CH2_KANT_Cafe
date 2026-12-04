@@ -1,0 +1,38 @@
+<!-- 문제2. 수량 버튼과 글자 수 세기 (HTML) -->
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="q2.js" defer></script>
+    <style>
+      .warm {
+        color: red;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>아메리카노 4,500원</h2>
+    <button id="minus" type="button">-</button><span id="qty">0</span>
+    <button id="plus" type="button">+</button>
+    <p>합계: <strong id="total">0원</strong></p>
+
+    <textarea
+      id="request"
+      maxlength="30"
+      rows="2"
+      placeholder="요청사항"
+    ></textarea>
+    <span id="req-len">0/30</span>
+  </body>
+</html>
+
+<!-- 
+예상화면
++ 3번 -> - 번 뒤: 수량 2, 합계 9,000원
+- 를 3번 더 누른 뒤: 수량 0, 합계 0원 (세 번째 -는 아무 변화 없음)
+요청사항에 샷 추가해 주세요를 입력하면 10/30, 25자 이상 입력하면 글자 수가 빨간색 굵은 글씨로 바뀜 
+-->
